@@ -35,6 +35,12 @@ Histórico de lançamentos com busca, filtros por status e categoria, indicadore
 
 ![Tela de registros de boletos com dados fictícios de demonstração](docs/screenshots/registros-boletos.svg)
 
+### Salários e funcionários
+
+Módulo de folha por funcionário e filial: salário líquido, consolidado mensal, saldo a pagar e status de pagamento por competência, com total consolidado da rede — mostrando que o sistema cobre a operação completa, não só contas a pagar.
+
+![Tela de salários por funcionário e filial com dados fictícios de demonstração](docs/screenshots/salarios-funcionarios.svg)
+
 > As telas do aplicativo mobile serão adicionadas depois, após uma rodada de melhorias no app.
 
 

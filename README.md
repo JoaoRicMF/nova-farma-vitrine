@@ -7,7 +7,36 @@ Sistema desenvolvido para uma farmácia real, composto por dois produtos integra
 1. **Sistema web de gestão financeira multi-tenant** — controle de contas a pagar e receber, conciliação, fluxo de caixa e relatórios gerenciais.
 2. **Aplicativo mobile de catálogo/e-commerce** — o cliente consulta produtos, monta o pedido no app e fecha a venda pelo **WhatsApp** (sem pagamento dentro do app), do jeito que o comércio local já trabalha.
 
-<!-- 📸 PRINT 1 (adicionar): tela inicial/dashboard do sistema financeiro com dados fictícios ou borrados -->
+## Telas do sistema financeiro
+
+> **Dados fictícios:** todas as telas abaixo foram capturadas em ambiente de demonstração, com dados de seed criados apenas para ilustrar o sistema (lançamentos marcados como `[SEED]`). Nenhum valor, nome ou informação real da farmácia ou de clientes aparece nas imagens.
+
+### Dashboard financeiro
+
+Visão do período com contas a pagar, vencidos, próximos vencimentos, fluxo de caixa do dia, evolução, gastos por categoria e calendário de vencimentos.
+
+![Dashboard do sistema financeiro com dados fictícios de demonstração](docs/screenshots/dashboard-financeiro.svg)
+
+### Novo lançamento com leitura de código de barras
+
+O lançamento de contas começa pela leitura ou colagem do código de barras do boleto, que preenche valor e vencimento automaticamente, sem digitação manual.
+
+![Tela de novo lançamento com leitura de código de barras e dados fictícios de demonstração](docs/screenshots/novo-lancamento-codigo-barras.svg)
+
+### Lançamentos recorrentes
+
+Contratos e despesas fixas mensais viram regras de recorrência: cada uma gera o lançamento pendente automaticamente no início do mês, com alerta de contrato próximo do vencimento e de reajuste.
+
+![Tela de lançamentos recorrentes com dados fictícios de demonstração](docs/screenshots/lancamentos-recorrentes.svg)
+
+### Registros de boletos
+
+Histórico de lançamentos com busca, filtros por status e categoria, indicadores de ticket médio e média diária, e exportação em PDF.
+
+![Tela de registros de boletos com dados fictícios de demonstração](docs/screenshots/registros-boletos.svg)
+
+> As telas do aplicativo mobile serão adicionadas depois, após uma rodada de melhorias no app.
+
 
 ## O problema
 
@@ -19,8 +48,6 @@ Pequenas farmácias costumam controlar o financeiro em planilhas e fechar vendas
 - **Catálogo que alimenta o WhatsApp:** o app sincroniza estoque, preços e pedidos com o sistema central via **APIs REST**; o cliente monta o pedido com preço atualizado e a conversa no WhatsApp já começa com o pedido pronto.
 - **Multi-tenant desde o início:** a arquitetura foi desenhada para atender mais de uma loja no mesmo sistema, com isolamento de dados por tenant — pensando em virar produto, não só um sistema sob encomenda.
 
-<!-- 📸 PRINT 2 (adicionar): app mobile — catálogo de produtos (sem preços/dados reais da loja, ou com dados de demonstração) -->
-<!-- 📸 PRINT 3 (adicionar): app mobile — montagem do pedido / envio para o WhatsApp -->
 
 ## Funcionalidades
 
@@ -98,5 +125,3 @@ flowchart LR
 
 - GitHub: https://github.com/JoaoRicMF
 - LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-ricardo-machado-filho-ba8a97347/
-
-<!-- 📸 PRINT 4 (opcional): fluxo de caixa / DRE com dados fictícios -->

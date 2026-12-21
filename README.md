@@ -130,4 +130,4 @@ flowchart LR
 **João Ricardo Machado Filho** — estudante de Ciência da Computação na UFCAT (6º semestre concluído, conclusão prevista para 2028), com foco em back-end/full-stack, arquitetura de sistemas e bancos de dados relacionais. Busco estágio remoto ou híbrido em Catalão (GO).
 
 - GitHub: https://github.com/JoaoRicMF
-- LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-ricardo-machado-filho-ba8a97347/
+- LinkedIn: https://www.linkedin.com/in/joaoricardomf/
